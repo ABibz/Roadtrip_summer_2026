@@ -279,7 +279,64 @@
     .leg, .card, .lodging{margin-left:48px;}
     .cumkm{font-size:10px;}
     .facts{grid-template-columns:1fr;}
+    .summary-wrap{padding:0 12px;}
+    .summary-table th, .summary-table td{padding:8px 6px; font-size:11px;}
   }
+
+  /* SUMMARY TABLE */
+  .summary-wrap{
+    max-width:760px;
+    margin:-30px auto 0;
+    padding:0 20px;
+    position:relative;
+    z-index:3;
+  }
+  .summary-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:8px;
+    box-shadow:0 8px 24px rgba(19,40,33,0.18);
+    padding:20px 20px 8px;
+  }
+  .summary-card h2{
+    font-size:15px;
+    color:var(--pine-dark);
+    margin:0 0 4px;
+  }
+  .summary-card .summary-note{
+    font-size:11.5px; color:#8A8168; margin:0 0 14px;
+  }
+  table.summary-table{
+    width:100%;
+    border-collapse:collapse;
+  }
+  .summary-table th{
+    background:var(--pine);
+    color:#fff;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:0.03em;
+    text-align:left;
+    padding:9px 8px;
+  }
+  .summary-table th.num, .summary-table td.num{text-align:center;}
+  .summary-table td{
+    padding:9px 8px;
+    font-size:12.5px;
+    border-bottom:1px solid var(--line);
+    color:var(--ink);
+  }
+  .summary-table tr:nth-child(even) td{background:#F1ECDC;}
+  .summary-table .lvl{
+    display:inline-block;
+    font-size:10.5px; font-weight:600;
+    padding:2px 8px;
+    border-radius:20px;
+  }
+  .lvl.easy{background:#E4F0E6; color:var(--easy);}
+  .lvl.mod{background:#E3EBF4; color:var(--mod);}
+  .lvl.hard{background:#F5E3E0; color:var(--hard);}
+  .lvl.na{background:#EEE8D6; color:#6B6244;}
 </style>
 </head>
 <body>
@@ -287,8 +344,8 @@
 <div class="hero">
   <div class="hero-inner">
     <div class="eyebrow">Carnet de route</div>
-    <h1>Des Vosges à l'Hérault</h1>
-    <p class="sub">Départ d'Aulnay-sous-Bois · 10 étapes, 6 massifs, 7 randonnées, une halte en famille à Pézenas, un détour chez Soraya à Alicante, et une arrivée finale à Villanueva de la Concepción.</p>
+    <h1>D'Aulnay-sous-Bois à l'Andalousie</h1>
+    <p class="sub">Un road-trip rando à travers 6 massifs français — Vosges, Jura, Savoie, Chartreuse, Queyras, Verdon — puis Cassis, une halte en famille à Pézenas, un détour chez Soraya à Alicante, et une arrivée finale à Villanueva de la Concepción en Andalousie.</p>
     <div class="hero-stats">
       <div class="hstat"><div class="num">7</div><div class="lbl">Randonnées</div></div>
       <div class="hstat"><div class="num">~2485</div><div class="lbl">Km parcourus</div></div>
@@ -301,7 +358,61 @@
   </div>
 </div>
 
+<div class="summary-wrap">
+  <div class="summary-card">
+    <h2>Tableau synthétique</h2>
+    <p class="summary-note">Cliquez sur une randonnée plus bas pour le détail (parking, durée, conseils, QR code).</p>
+    <table class="summary-table">
+      <tr>
+        <th class="num">#</th><th>Étape</th><th>Randonnée</th><th>Niveau</th><th class="num">Km étape</th><th class="num">Km cumul.</th><th class="num">Péage ~</th>
+      </tr>
+      <tr>
+        <td class="num">–</td><td>Aulnay-sous-Bois</td><td>Départ</td><td><span class="lvl na">—</span></td><td class="num">—</td><td class="num">0</td><td class="num">—</td>
+      </tr>
+      <tr>
+        <td class="num">1</td><td>Plainfaing (Vosges)</td><td>Circuit des 3 Lacs</td><td><span class="lvl mod">Modéré+</span></td><td class="num">490</td><td class="num">490</td><td class="num">28€</td>
+      </tr>
+      <tr>
+        <td class="num">2</td><td>Pont-de-Poitte (Jura)</td><td>Tour des 4 Lacs</td><td><span class="lvl easy">Facile+</span></td><td class="num">230</td><td class="num">720</td><td class="num">19€</td>
+      </tr>
+      <tr>
+        <td class="num">3</td><td>Saint-Genix-les-Villages (Savoie)</td><td>Lac du Bourget</td><td><span class="lvl easy">Facile</span></td><td class="num">115</td><td class="num">835</td><td class="num">10€</td>
+      </tr>
+      <tr>
+        <td class="num">4</td><td>Saint-Pierre-d'Entremont (Chartreuse)</td><td>Cascades Cirque St-Même</td><td><span class="lvl mod">Modéré</span></td><td class="num">55</td><td class="num">890</td><td class="num">0€</td>
+      </tr>
+      <tr>
+        <td class="num">5</td><td>Molines-en-Queyras (Queyras)</td><td>Lac Miroir + Ste-Anne</td><td><span class="lvl hard">Modéré+</span></td><td class="num">210</td><td class="num">1100</td><td class="num">0€</td>
+      </tr>
+      <tr>
+        <td class="num">6</td><td>Quinson (Verdon)</td><td>Basses Gorges du Verdon</td><td><span class="lvl easy">Facile+</span></td><td class="num">165</td><td class="num">1265</td><td class="num">0€</td>
+      </tr>
+      <tr>
+        <td class="num">7</td><td>Cassis (Méditerranée)</td><td>Boucle des 3 Calanques</td><td><span class="lvl hard">Difficile</span></td><td class="num">95</td><td class="num">1360</td><td class="num">0€</td>
+      </tr>
+      <tr>
+        <td class="num">8</td><td>Pézenas (Hérault)</td><td>Étape famille</td><td><span class="lvl na">—</span></td><td class="num">175</td><td class="num">1535</td><td class="num">15€</td>
+      </tr>
+      <tr>
+        <td class="num">9</td><td>Alicante (Espagne)</td><td>Étape famille — chez Soraya</td><td><span class="lvl na">—</span></td><td class="num">510</td><td class="num">2045</td><td class="num">38€</td>
+      </tr>
+      <tr>
+        <td class="num">10</td><td>Villanueva de la Concepción (Espagne)</td><td>Arrivée finale</td><td><span class="lvl na">—</span></td><td class="num">440</td><td class="num">2485</td><td class="num">6€</td>
+      </tr>
+      <tr>
+        <td class="num" colspan="4" style="text-align:right; font-weight:600; background:#EFE7D2;">Total péages estimés</td>
+        <td class="num" style="background:#EFE7D2;"></td>
+        <td class="num" style="background:#EFE7D2;"></td>
+        <td class="num" style="font-weight:700; background:#EFE7D2; color:var(--rust);">≈116€</td>
+      </tr>
+    </table>
+    <p class="summary-note" style="margin-top:10px;">Péages estimés à titre indicatif (autoroutes françaises + AP-7/A-7 espagnoles) — à vérifier avec un calculateur d'itinéraire avant le départ.</p>
+  </div>
+</div>
+
 <div class="trail-wrap">
+
+  <div class="leg">🚗 <b>Départ : 5 Place Mercure, Aulnay-sous-Bois → Orbey</b> · ≈ 490 km · ≈ 5h00 de route</div>
 
   <!-- DAY 1 -->
   <div class="day-section">
@@ -311,7 +422,7 @@
         <div class="day-eyebrow">Jeu. 16 → Sam. 18 juil · Vosges</div>
         <h2>Plainfaing</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>0 km</b></div>
+      <div class="cumkm">Km cumulés<b>490 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AG9NLjB-jACsZLvUOroVwXXk2q7yxNl0VOxjkehjpoMSVcBT70860O3VyD-iovBpE2vHNgkOkOG6NuaoBY1dviK_VwODOFivakHek72B104H7WgTN2mzHGgqGQ4GsJmrL1sqZq2Atf_xoURCQiUGw2OsusAXNA=s4800-w800-h600" alt="Lac Noir, Vosges">
@@ -348,7 +459,7 @@
         <div class="day-eyebrow">Sam. 18 → Dim. 19 juil · Jura</div>
         <h2>Pont-de-Poitte</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>230 km</b></div>
+      <div class="cumkm">Km cumulés<b>720 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AJRVUZPdpONR0JCQF3nGxVJYU11mZ1jq6KhcA1rP2e8wQRpY6f8S6hhTubu8VKd2EXCG2VDChk8pXxURk4FsSNtj1h5_hMn4LPyvS8M8RA2GkAwBvvZlPjre1ij4fKit7VH_BmfEJDaIzFbPYHUOKswQizvWow=s4800-w800-h600" alt="Parking du Mont des Ifs, Jura">
@@ -385,7 +496,7 @@
         <div class="day-eyebrow">Dim. 19 → Mar. 21 juil · Savoie</div>
         <h2>Saint-Genix-les-Villages</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>345 km</b></div>
+      <div class="cumkm">Km cumulés<b>835 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AG9NLjDRqVfA4qLux5GFbKe7rU6ze2ELDhijE-zPXiZ_3YUEPyCnj4ADpjKZp58cCp9B2RgDr4TjcE8wnCW67jyjda-1sYrqeOFWEdR6zUYdSNd0S9g2CceNu5XkgErRuuXjGQYe6OCoDwMWvdv1Cm2f7GsaiQ=s4800-w800-h600" alt="Grand Port, Lac du Bourget, Aix-les-Bains">
@@ -422,7 +533,7 @@
         <div class="day-eyebrow">Mar. 21 juil · Chartreuse / Belledonne</div>
         <h2>Cirque de Saint-Même</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>400 km</b></div>
+      <div class="cumkm">Km cumulés<b>890 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AJRVUZNwbqHQ3r83q3vno9BsCWsfYv79CwLsVmLslDSJw8sDXdC4cKHfZCcOP_VPjQwRhpkesV8w37M3rIj4g6BAXRKolsFhC-FrSsEcHrHg-Zu1A_A7Ku6mjPBOjV3WK_YDlyS9-08EIWKHj3UeFw=s4800-w800-h600" alt="Cirque de Saint-Même">
@@ -459,7 +570,7 @@
         <div class="day-eyebrow">Mar. 21 → Mer. 22 juil · Queyras</div>
         <h2>Molines-en-Queyras</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>610 km</b></div>
+      <div class="cumkm">Km cumulés<b>1100 km</b></div>
     </div>
     <div class="card">
       <div class="card-photo placeholder">📷 Photo bientôt disponible</div>
@@ -496,7 +607,7 @@
         <div class="day-eyebrow">Mer. 22 → Ven. 24 juil · Verdon</div>
         <h2>Lurs</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>775 km</b></div>
+      <div class="cumkm">Km cumulés<b>1265 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AG9NLjBzOTTf5NfUc_907SxdqrUvObxMn4ojUzYaDfUxDw38YIc1ekBs-LoQMttqbop3200cyyUfaxSwWstFKDTHaVlqCf6-p-n8wAyq1B1CbPDzgpU6nQ4__WLBuNkhm2elZRwbuDulEYtsYDdniw=s4800-w800-h600" alt="Basses Gorges du Verdon, Quinson">
@@ -533,7 +644,7 @@
         <div class="day-eyebrow">Ven. 24 → Mer. 29 juil · Méditerranée</div>
         <h2>Marseille (Youcamp Village)</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>870 km</b></div>
+      <div class="cumkm">Km cumulés<b>1360 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AG9NLjAUG9wBHdWp5EgTi0yKqNoxhiTJC_YagbszEfKe-90gNPjkcmNjZMsTAG_fpkZPpqZhPo6DJPOxlEiZbSN3Z0hXwprzj328aYla0iAW7atIG6paTu4bTtl9igy6kk5BrJ6fle0tGam1JZ6j=s4800-w800-h600" alt="Parking Presqu'île, Cassis">
@@ -570,7 +681,7 @@
         <div class="day-eyebrow">Mer. 29 juil · Hérault</div>
         <h2>Pézenas — Étape famille</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>1045 km</b></div>
+      <div class="cumkm">Km cumulés<b>1535 km</b></div>
     </div>
     <div class="card">
       <img class="card-photo" src="https://lh3.googleusercontent.com/place-photos/AJRVUZM6TYpsbUOIGkSpI0jnNb87QbzHN84bAuqOLfbERH8KiHBV2i-qyM-9lEdnx89UqovpQLqpi0N-wyNJMp-eVEY8cXivV_FF6qUTlfE-6bu4bAxuVm2ClbwE1lkhbdZY4xXoEl8zkH5P0NJe7Q=s4800-w800-h600" alt="Pézenas, Hérault">
@@ -603,7 +714,7 @@
         <div class="day-eyebrow">1 jour · Espagne — Costa Blanca</div>
         <h2>Alicante</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>1555 km</b></div>
+      <div class="cumkm">Km cumulés<b>2045 km</b></div>
     </div>
     <div class="card">
       <div class="card-photo placeholder">📷 Photo bientôt disponible</div>
@@ -637,7 +748,7 @@
         <div class="day-eyebrow">Espagne — Andalousie</div>
         <h2>Villanueva de la Concepción — Arrivée finale</h2>
       </div>
-      <div class="cumkm">Km cumulés<b>1995 km</b></div>
+      <div class="cumkm">Km cumulés<b>2485 km</b></div>
     </div>
     <div class="card">
       <div class="card-photo placeholder">📷 Photo bientôt disponible</div>
