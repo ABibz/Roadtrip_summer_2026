@@ -39,83 +39,77 @@
   <section class="section" id="carte">
     <div class="section-head"><div><div class="eyebrow">Le parcours</div><h2 class="section-title">La route des Balkans</h2></div><p>Vue d’ensemble des 8 haltes</p></div>
     <div class="mapbox">
-      <svg class="route-map" viewBox="0 0 1200 720" role="img" aria-label="Carte illustrée de l'Europe montrant Aulnay-sous-Bois près de Paris et le circuit familial dans les Balkans">
+      <svg class="route-map" viewBox="0 0 1100 760" role="img" aria-label="Carte illustrée de l'Albanie, du Monténégro et de la Grèce, avec les huit étapes du road trip">
         <defs>
-          <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9e0e5"/><stop offset="1" stop-color="#d8ece6"/></linearGradient>
-          <pattern id="papergrain" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="4" cy="6" r="1.2" fill="#6c9e9c" opacity=".18"/></pattern>
-          <filter id="softshadow"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#173d42" flood-opacity=".22"/></filter>
+          <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b5dfe5"/><stop offset="1" stop-color="#d9eee8"/></linearGradient>
+          <pattern id="mapdots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.2" fill="#7fa99b" opacity=".22"/></pattern>
+          <filter id="softshadow"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#173d42" flood-opacity=".2"/></filter>
         </defs>
-        <rect width="1200" height="720" fill="url(#sea)"/>
-        <rect width="1200" height="720" fill="url(#papergrain)"/>
-        <!-- Europe, drawn as a friendly illustrated atlas -->
-        <path d="M75 310 L105 260 155 245 184 207 245 190 278 151 340 145 380 112 444 130 485 95 548 103 580 72 645 90 675 55 720 72 755 112 810 100 852 128 902 119 955 150 1005 147 1068 177 1120 218 1170 245 1182 330 1150 378 1175 430 1132 478 1092 520 1050 540 1020 596 966 612 922 650 865 631 828 660 785 628 744 650 706 614 665 626 630 590 600 566 558 570 525 532 488 520 454 492 420 482 392 450 350 440 320 414 285 402 248 420 214 402 185 374 145 380 118 350Z" fill="#f3edcf" stroke="#718f80" stroke-width="4" stroke-linejoin="round"/>
-        <!-- Iberian peninsula -->
-        <path d="M92 402 L145 382 190 395 230 420 246 474 226 530 180 558 130 542 95 500 78 450Z" fill="#f3edcf" stroke="#718f80" stroke-width="4"/>
-        <!-- Italy and the boot -->
-        <path d="M500 400 L530 414 545 450 565 475 576 512 600 535 594 555 570 542 552 515 535 490 520 462 498 438Z" fill="#f3edcf" stroke="#718f80" stroke-width="4" stroke-linejoin="round"/>
-        <path d="M570 542 L610 558 633 578 620 594 590 580Z" fill="#f3edcf" stroke="#718f80" stroke-width="3"/>
-        <!-- Scandinavia -->
-        <path d="M530 92 L555 36 590 18 620 35 613 85 585 130 568 188 540 208 518 175Z" fill="#f3edcf" stroke="#718f80" stroke-width="4"/>
-        <path d="M625 45 L663 8 704 22 720 70 705 116 675 143 642 120Z" fill="#f3edcf" stroke="#718f80" stroke-width="4"/>
-        <!-- Great Britain and Ireland -->
-        <path d="M275 220 L292 188 320 178 336 200 326 236 307 263 284 254Z" fill="#f3edcf" stroke="#718f80" stroke-width="3"/>
-        <path d="M244 228 L257 208 272 214 270 239 253 251Z" fill="#f3edcf" stroke="#718f80" stroke-width="3"/>
-        <!-- Country borders, deliberately simplified -->
-        <g fill="none" stroke="#b8b99a" stroke-width="2.5" stroke-linecap="round" opacity=".95">
-          <path d="M350 145 L360 205 405 238 430 280 410 325 430 370 400 420"/>
-          <path d="M430 130 L455 190 490 230 480 280 515 315 500 360 520 405"/>
-          <path d="M550 205 L600 220 640 250 680 280 720 305 770 310"/>
-          <path d="M610 280 L600 330 625 370 650 410 680 450 710 500"/>
-          <path d="M720 170 L750 220 790 250 820 290 850 330"/>
-          <path d="M820 130 L840 190 880 225 900 270 940 310"/>
-          <path d="M930 170 L950 220 990 260 1025 300"/>
-          <path d="M245 420 L300 390 350 400 392 450"/>
-          <path d="M480 520 L515 480 550 460 600 455"/>
+        <rect width="1100" height="760" fill="url(#sea)"/><rect width="1100" height="760" fill="url(#mapdots)"/>
+        <!-- Regional land masses -->
+        <path d="M265 -20 H1120 V780 H360 L345 720 370 665 345 610 360 560 335 510 350 465 325 420 340 370 315 320 330 270 300 225 315 180 280 130Z" fill="#f3edcf" stroke="#789584" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Italy's heel across the Adriatic -->
+        <path d="M0 465 L70 430 125 440 165 470 190 515 175 550 130 565 90 545 55 520 0 520Z" fill="#f3edcf" stroke="#789584" stroke-width="4"/>
+        <path d="M0 360 L55 330 100 345 125 375 105 410 55 420 0 405Z" fill="#f3edcf" stroke="#789584" stroke-width="4"/>
+        <!-- Greece and western mainland -->
+        <path d="M380 600 L445 575 500 595 540 630 565 680 550 760 H380 L350 720 365 670Z" fill="#f3edcf" stroke="#789584" stroke-width="4"/>
+        <path d="M540 690 L600 670 645 690 675 730 660 760 H550Z" fill="#f3edcf" stroke="#789584" stroke-width="3"/>
+        <!-- Island hints -->
+        <g fill="#f3edcf" stroke="#789584" stroke-width="2.5"><path d="M255 585l22-8 16 13-7 18-22 2z"/><path d="M300 640l18-7 14 12-8 15-19-3z"/><path d="M710 700l18-6 13 12-8 14-18-3z"/></g>
+        <!-- Simplified borders -->
+        <g fill="none" stroke="#b6b99b" stroke-width="3" stroke-linecap="round">
+          <path d="M350 30 L410 100 445 165 420 230 455 290 430 350"/>
+          <path d="M535 15 L565 85 600 145 580 210 615 265 600 330"/>
+          <path d="M750 20 L730 100 775 160 750 225 790 290"/>
+          <path d="M920 70 L890 145 925 210 900 280 950 340"/>
+          <path d="M460 380 L520 410 560 455 545 510 585 555"/>
+          <path d="M350 500 L410 480 475 500 520 550"/>
         </g>
-        <!-- Decorative illustrated details -->
+        <!-- Mountain ranges and forest details -->
+        <g fill="#c6d5ad" stroke="#7c9a7d" stroke-width="2">
+          <path d="M470 105l30-45 30 45z M505 115l38-58 38 58z M550 108l26-39 26 39z"/>
+          <path d="M760 370l32-48 32 48z M800 380l38-58 38 58z M850 372l27-42 27 42z"/>
+          <path d="M430 560l30-45 30 45z M470 570l35-53 35 53z"/>
+        </g>
         <g fill="#4d927f" stroke="#285e55" stroke-width="2">
-          <path d="M150 300l-13 22h26z M150 311l-17 26h34z M150 326v13" />
-          <path d="M365 165l-12 20h24z M365 176l-16 24h32z M365 190v12"/>
-          <path d="M760 180l-14 23h28z M760 192l-18 28h36z M760 208v12"/>
-          <path d="M1000 390l-13 22h26z M1000 402l-17 26h34z M1000 418v12"/>
-          <path d="M870 555l-13 22h26z M870 567l-17 26h34z M870 583v12"/>
+          <path d="M660 100l-13 22h26z M660 112l-17 26h34z M660 128v13"/>
+          <path d="M880 470l-13 22h26z M880 482l-17 26h34z M880 498v13"/>
+          <path d="M300 270l-13 22h26z M300 282l-17 26h34z M300 298v13"/>
+          <path d="M520 680l-13 22h26z M520 692l-17 26h34z M520 708v13"/>
         </g>
         <g fill="#fffdf0" stroke="#8ba9a4" stroke-width="2">
-          <path d="M90 165q10-16 23-5 12-17 25 0 17-2 17 12H91Z"/>
-          <path d="M910 95q10-16 23-5 12-17 25 0 17-2 17 12h-65Z"/>
-          <path d="M1080 500q10-16 23-5 12-17 25 0 17-2 17 12h-65Z"/>
+          <path d="M90 180q10-16 23-5 12-17 25 0 17-2 17 12H91Z"/>
+          <path d="M180 650q10-16 23-5 12-17 25 0 17-2 17 12h-65Z"/>
+          <path d="M950 160q10-16 23-5 12-17 25 0 17-2 17 12h-65Z"/>
         </g>
-        <g transform="translate(1040 82)"><circle r="25" fill="#f5c65d" stroke="#b77c39" stroke-width="3"/><g stroke="#b77c39" stroke-width="3"><path d="M0-39v-10 M0 39v10 M-39 0h-10 M39 0h10 M-28-28l-8-8 M28 28l8 8 M28-28l8-8 M-28 28l-8 8"/></g></g>
-        <g font-family="DM Sans, sans-serif" font-size="17" font-weight="800" letter-spacing="2" fill="#688879" opacity=".95">
-          <text x="390" y="350">FRANCE</text><text x="615" y="250">EUROPE CENTRALE</text><text x="840" y="460">BALKANS</text><text x="710" y="650">GRÈCE</text><text x="560" y="25">SCANDINAVIE</text>
+        <!-- Sea and country labels -->
+        <g font-family="DM Sans,sans-serif" font-weight="800" letter-spacing="2" fill="#658779">
+          <text x="620" y="65" font-size="18">CROATIE</text><text x="760" y="195" font-size="18">BOSNIE-HERZÉGOVINE</text>
+          <text x="910" y="300" font-size="18">SERBIE</text><text x="800" y="520" font-size="17">MACÉDOINE DU NORD</text>
+          <text x="440" y="420" font-size="18" fill="#315f50">MONTÉNÉGRO</text><text x="455" y="540" font-size="19" fill="#315f50">ALBANIE</text>
+          <text x="520" y="720" font-size="19" fill="#315f50">GRÈCE</text>
         </g>
-        <g font-family="DM Sans, sans-serif" font-size="15" font-weight="700" fill="#385a55">
-          <text x="330" y="300">Paris</text><text x="530" y="420">Italie</text><text x="760" y="390">Roumanie</text><text x="940" y="350">Mer Noire</text>
+        <g font-family="Playfair Display,serif" font-size="25" font-style="italic" fill="#54899a">
+          <text x="45" y="270">Mer Adriatique</text><text x="105" y="615">Mer Ionienne</text><text x="760" y="690">Mer Égée</text>
         </g>
-        <text x="80" y="620" font-family="Playfair Display,serif" font-size="24" font-style="italic" fill="#568b9b">Océan Atlantique</text>
-        <text x="180" y="690" font-family="Playfair Display,serif" font-size="22" font-style="italic" fill="#568b9b">Mer Méditerranée</text>
-        <!-- Home marker near Paris -->
-        <g transform="translate(390 340)" filter="url(#softshadow)">
-          <path d="M0 22 C-5 12 -23 -4 -23 -18a23 23 0 1 1 46 0C23-4 5 12 0 22Z" fill="#d9784e" stroke="#fffdf0" stroke-width="4"/>
-          <circle cy="-18" r="8" fill="#fffdf0"/>
+        <g font-family="DM Sans,sans-serif" font-size="15" font-weight="700" fill="#55746b">
+          <text x="25" y="490">ITALIE</text><text x="830" y="735">Corfou</text>
         </g>
-        <g transform="translate(420 325)" filter="url(#softshadow)">
-          <rect width="190" height="39" rx="19" fill="#fffdf0"/><text x="14" y="25" font-size="15" font-weight="800" fill="#244c45">AULNAY-SOUS-BOIS</text>
+        <!-- Main route, in geographic order -->
+        <path id="trip-route" d="M505 430 Q520 385 545 350 Q510 300 465 285 Q430 380 485 485 Q520 555 555 635 Q540 590 520 555 Q505 520 495 485 Q500 450 505 430" fill="none" stroke="#fffdf0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M505 430 Q520 385 545 350 Q510 300 465 285 Q430 380 485 485 Q520 555 555 635 Q540 590 520 555 Q505 520 495 485 Q500 450 505 430" fill="none" stroke="#d9784e" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 12"/>
+        <!-- Stops -->
+        <g filter="url(#softshadow)" font-family="DM Sans,sans-serif" font-weight="800">
+          <g><circle cx="505" cy="430" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="505" y="436" text-anchor="middle" font-size="16" fill="#24594d">1</text><text x="465" y="410" text-anchor="end" font-size="17" fill="#183b34">Shkodër</text></g>
+          <g><circle cx="545" cy="350" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="545" y="356" text-anchor="middle" font-size="16" fill="#24594d">2</text><text x="570" y="345" font-size="17" fill="#183b34">Podgorica</text></g>
+          <g><circle cx="465" cy="285" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="465" y="291" text-anchor="middle" font-size="16" fill="#24594d">3</text><text x="435" y="260" text-anchor="end" font-size="17" fill="#183b34">Kotor · Dub</text></g>
+          <g><circle cx="485" cy="485" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="485" y="491" text-anchor="middle" font-size="16" fill="#24594d">4</text><text x="515" y="480" font-size="17" fill="#183b34">Sarandë</text></g>
+          <g><circle cx="555" cy="635" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="555" y="641" text-anchor="middle" font-size="16" fill="#24594d">5</text><text x="585" y="640" font-size="17" fill="#183b34">Prévéza</text></g>
+          <g><circle cx="520" cy="555" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="520" y="561" text-anchor="middle" font-size="16" fill="#24594d">6</text><text x="490" y="550" text-anchor="end" font-size="16" fill="#183b34">Gjirokastër</text></g>
+          <g><circle cx="495" cy="485" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="495" y="491" text-anchor="middle" font-size="16" fill="#24594d">7</text><text x="460" y="510" text-anchor="end" font-size="16" fill="#183b34">Berat</text></g>
+          <g><circle cx="505" cy="430" r="20" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="505" y="436" text-anchor="middle" font-size="16" fill="#24594d">8</text><text x="535" y="455" font-size="16" fill="#183b34">Tirana</text></g>
         </g>
-        <!-- Balkan road trip route, geographically positioned -->
-        <path id="trip-route" d="M1010 525 Q1030 545 1015 570 Q1000 590 1025 612 Q1050 630 1070 645 Q1090 658 1080 675 Q1060 688 1030 670 Q1005 655 980 645 Q955 635 940 620" fill="none" stroke="#fffdf0" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M1010 525 Q1030 545 1015 570 Q1000 590 1025 612 Q1050 630 1070 645 Q1090 658 1080 675 Q1060 688 1030 670 Q1005 655 980 645 Q955 635 940 620" fill="none" stroke="#d9784e" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 12"/>
-        <g filter="url(#softshadow)" font-family="DM Sans, sans-serif" font-weight="800">
-          <g><circle cx="1010" cy="525" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="1010" y="531" text-anchor="middle" font-size="16" fill="#24594d">1</text><text x="965" y="500" font-size="16" fill="#183b34">Shkodër</text></g>
-          <g><circle cx="1015" cy="570" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="1015" y="576" text-anchor="middle" font-size="16" fill="#24594d">2</text><text x="1038" y="565" font-size="15" fill="#183b34">Podgorica</text></g>
-          <g><circle cx="1025" cy="612" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="1025" y="618" text-anchor="middle" font-size="16" fill="#24594d">3</text><text x="1050" y="608" font-size="15" fill="#183b34">Kotor</text></g>
-          <g><circle cx="1070" cy="645" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="1070" y="651" text-anchor="middle" font-size="16" fill="#24594d">4</text><text x="1092" y="640" font-size="15" fill="#183b34">Sarandë</text></g>
-          <g><circle cx="1080" cy="675" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="1080" y="681" text-anchor="middle" font-size="16" fill="#24594d">5</text><text x="1099" y="704" font-size="14" fill="#183b34" text-anchor="end">Prévéza</text></g>
-          <g><circle cx="1030" cy="670" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="1030" y="676" text-anchor="middle" font-size="16" fill="#24594d">6</text><text x="1008" y="700" font-size="14" fill="#183b34" text-anchor="end">Gjirokastër</text></g>
-          <g><circle cx="980" cy="645" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="980" y="651" text-anchor="middle" font-size="16" fill="#24594d">7</text><text x="954" y="675" font-size="14" fill="#183b34" text-anchor="end">Berat</text></g>
-          <g><circle cx="940" cy="620" r="19" fill="#fffdf0" stroke="#24594d" stroke-width="4"/><text x="940" y="626" text-anchor="middle" font-size="16" fill="#24594d">8</text><text x="912" y="610" font-size="15" fill="#183b34" text-anchor="end">Tirana</text></g>
-        </g>
-        <!-- Small car stays upright throughout the animation -->
+        <!-- Car travels along route but never rolls upside down -->
         <g class="car-icon" filter="url(#softshadow)">
           <g transform="translate(-23,-14)">
             <path d="M-25 5 L-19 -7 Q-16 -13 -8 -13 H10 Q17 -13 21 -5 L27 5 L30 10 V16 H-29 V10Z" fill="#d9784e" stroke="#75412f" stroke-width="2"/>
@@ -123,12 +117,12 @@
             <circle cx="-17" cy="16" r="5.5" fill="#263c3a" stroke="#fff" stroke-width="2"/><circle cx="18" cy="16" r="5.5" fill="#263c3a" stroke="#fff" stroke-width="2"/>
             <path d="M-29 6h5 M28 6h4" stroke="#ffe6a5" stroke-width="3" stroke-linecap="round"/>
           </g>
-          <animateMotion dur="32s" repeatCount="indefinite" rotate="0"><mpath href="#trip-route"/></animateMotion>
+          <animateMotion dur="34s" repeatCount="indefinite" rotate="0"><mpath href="#trip-route"/></animateMotion>
         </g>
-        <g transform="translate(30 28)" filter="url(#softshadow)"><rect width="390" height="54" rx="27" fill="#fffdf0" opacity=".97"/><text x="22" y="23" font-size="14" font-weight="800" letter-spacing="1.4" fill="#244c45">NOTRE VOYAGE DE RÊVE</text><text x="22" y="42" font-size="13" font-weight="600" fill="#6b8176">Aulnay-sous-Bois → les Balkans · Été 2027</text></g>
-        <g transform="translate(870 28)" filter="url(#softshadow)"><rect width="290" height="44" rx="22" fill="#fffdf0"/><text x="145" y="28" text-anchor="middle" font-size="14" font-weight="800" fill="#31564a">EUROPE · ALBANIE · MONTÉNÉGRO · GRÈCE</text></g>
+        <g transform="translate(28 25)" filter="url(#softshadow)"><rect width="390" height="54" rx="27" fill="#fffdf0" opacity=".97"/><text x="22" y="23" font-size="14" font-weight="800" letter-spacing="1.4" fill="#244c45">NOTRE ROAD TRIP FAMILIAL</text><text x="22" y="42" font-size="13" font-weight="600" fill="#6b8176">Albanie · Monténégro · Grèce · Été 2027</text></g>
+        <g transform="translate(820 25)" filter="url(#softshadow)"><rect width="250" height="44" rx="22" fill="#fffdf0"/><text x="125" y="28" text-anchor="middle" font-size="14" font-weight="800" fill="#31564a">LES BALKANS · 8 ÉTAPES</text></g>
       </svg>
-      <div class="map-note">Carte illustrée à l’échelle de l’Europe : Aulnay-sous-Bois est repérée près de Paris, et le circuit des 8 étapes est agrandi dans les Balkans. Tracé décoratif, non destiné à la navigation GPS.</div>
+      <div class="map-note">Carte régionale illustrée centrée sur l’Albanie, le Monténégro et la Grèce, avec les pays voisins en repères. Les 8 étapes sont indiquées dans l’ordre du voyage. Tracé décoratif, non destiné à la navigation GPS.</div>
     </div>
   </section>
   <section class="section" id="etapes">
