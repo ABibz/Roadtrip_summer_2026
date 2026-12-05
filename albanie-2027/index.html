@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153d37">
+<title>Albanie · Monténégro · Grèce — Road trip 2027</title>
+<meta name="description" content="Carnet de route familial en Albanie, au Monténégro et en Grèce — du 21 juillet au 5 août 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--ink:#172b28;--green:#153d37;--green2:#24594d;--sand:#f5f0e5;--paper:#fffdf8;--muted:#697a72;--line:#e4ddce;--orange:#d47b4e;--gold:#e5b75b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sand);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit}.hero{background:linear-gradient(120deg,rgba(13,42,37,.96),rgba(25,75,64,.88)),radial-gradient(circle at 80% 10%,#78917c,transparent 42%);color:#fff;padding:30px 22px 62px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff20;border-radius:50%;right:-130px;bottom:-260px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}.nav,.wrap{max-width:1120px;margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-weight:700;letter-spacing:.08em;font-size:12px;text-transform:uppercase;color:#d9c99f}.nav a{text-decoration:none;font-size:13px;color:#e5eee8;margin-left:20px}.hero-content{max-width:1120px;margin:72px auto 0;position:relative;z-index:1}.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:11px;color:#e8c37d;font-weight:700}.hero h1{font:600 clamp(38px,7vw,72px)/1.02 'Playfair Display',serif;max-width:780px;margin:18px 0}.hero p{color:#d8e3dc;max-width:600px;line-height:1.7;font-size:16px}.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:36px;border-top:1px solid #ffffff35;padding-top:20px}.stat{padding:0 34px 0 0;margin-right:34px;border-right:1px solid #ffffff35}.stat:last-child{border:0}.stat strong{display:block;font:600 27px 'Playfair Display',serif}.stat span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#c5d5cb}.wrap{padding:0 22px}.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:42px 0 20px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--orange);font-weight:700}.intro h2,.section-title{font:600 clamp(27px,4vw,39px) 'Playfair Display',serif;margin:8px 0}.intro p{max-width:480px;color:var(--muted);line-height:1.65;font-size:14px}.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.pill{border:1px solid var(--line);background:#fffaf0;border-radius:99px;padding:8px 13px;font-size:12px;color:#4f6259}.section{padding:36px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}.section-head p{margin:0;color:var(--muted);font-size:13px}.mapbox{background:var(--paper);padding:10px;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 35px #2b3d2c0c}#map{height:420px;border-radius:12px;z-index:0}.map-note{padding:10px 6px 2px;color:var(--muted);font-size:11px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;padding:8px 13px;border-radius:30px;font:600 12px 'DM Sans';cursor:pointer;color:var(--muted)}.filter.active{background:var(--green);border-color:var(--green);color:white}.stays{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.stay{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;gap:16px;position:relative;transition:.2s}.stay:hover{transform:translateY(-2px);box-shadow:0 12px 25px #243a3010}.number{flex:0 0 38px;height:38px;border-radius:12px;background:#e8eee6;color:var(--green);display:grid;place-items:center;font-weight:700}.stay-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.stay h3{font:600 21px 'Playfair Display',serif;margin:0}.country{font-size:10px;text-transform:uppercase;letter-spacing:.1em;background:#edf1e9;color:#476354;padding:5px 8px;border-radius:20px}.dates{font-size:12px;color:var(--muted);margin:8px 0}.stay p{font-size:13px;color:#64736c;margin:0;line-height:1.55}.price{margin-left:auto;white-space:nowrap;font-weight:700;font-size:14px;color:var(--green)}.nights{font-size:11px;color:var(--muted);margin-top:8px}.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info{background:var(--green);color:#f7f4e9;border-radius:16px;padding:22px}.info .icon{font-size:22px}.info h3{font:600 19px 'Playfair Display',serif;margin:13px 0 7px}.info p{font-size:13px;line-height:1.6;color:#d0ddd4;margin:0}.budget{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:20px}.budget strong{font:600 36px 'Playfair Display',serif;color:var(--green)}.budget p{font-size:13px;color:var(--muted);margin:6px 0 0}.budget small{color:var(--muted);font-size:11px;max-width:310px;line-height:1.5}.footer{margin-top:40px;background:#102f2a;color:#c9d7ce;padding:30px 22px;text-align:center;font-size:12px;line-height:1.7}.footer strong{color:#f3d28e}.hidden{display:none!important}.leaflet-popup-content-wrapper{border-radius:10px}.leaflet-popup-content{font-family:'DM Sans';font-size:13px}
+@media(max-width:720px){.hero{padding-bottom:48px}.nav a{margin-left:10px;font-size:11px}.hero-content{margin-top:54px}.stat{padding-right:17px;margin-right:17px}.stat strong{font-size:23px}.intro{display:block}.stays,.info-grid{grid-template-columns:1fr}.stay{padding:16px}.price{font-size:12px}.budget{align-items:flex-start;flex-direction:column}#map{height:340px}.section{padding:25px 0}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav class="nav"><div class="brand">Carnet de voyage · Été 2027</div><div><a href="#carte">La carte</a><a href="#etapes">Les étapes</a><a href="#pratique">Préparer</a></div></nav>
+  <div class="hero-content">
+    <div class="kicker">21 juillet — 5 août 2027 · En famille</div>
+    <h1>Trois pays.<br>Une grande aventure.</h1>
+    <p>Un road trip entre montagnes des Balkans, cités historiques et eaux turquoise. Départ et retour à Tirana, avec des étapes en Albanie, au Monténégro et en Grèce.</p>
+    <div class="stats">
+      <div class="stat"><strong>16 jours</strong><span>de voyage</span></div>
+      <div class="stat"><strong>15 nuits</strong><span>sur la route</span></div>
+      <div class="stat"><strong>8 étapes</strong><span>hébergements</span></div>
+      <div class="stat"><strong>3 pays</strong><span>Balkans</span></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div><div class="eyebrow">Le voyage en un coup d’œil</div><h2>De la montagne à la mer</h2></div>
+    <p>Un itinéraire pensé pour alterner découvertes, baignades, balades et moments tranquilles. Les étapes d’activités et les randonnées seront précisées au fil de la préparation.</p>
+  </section>
+  <div class="pills"><span class="pill">👨‍👩‍👧‍👦 5 voyageurs</span><span class="pill">🚗 Road trip en voiture</span><span class="pill">🥾 Randonnées en boucle</span><span class="pill">🏖️ Plages & baignades</span><span class="pill">🥙 Repas halal locaux recherchés</span></div>
+  <section class="section" id="carte">
+    <div class="section-head"><div><div class="eyebrow">Le parcours</div><h2 class="section-title">La route des Balkans</h2></div><p>Vue d’ensemble des 8 haltes</p></div>
+    <div class="mapbox"><div id="map" aria-label="Carte interactive des étapes du road trip"></div><div class="map-note">Carte indicative : les repères situent les villes et zones de séjour, pas les adresses exactes des logements.</div></div>
+  </section>
+  <section class="section" id="etapes">
+    <div class="section-head"><div><div class="eyebrow">21 juillet — 5 août 2027</div><h2 class="section-title">Les 8 étapes</h2></div></div>
+    <div class="filters" aria-label="Filtrer les étapes">
+      <button class="filter active" data-filter="all">Toutes</button><button class="filter" data-filter="Albanie">Albanie</button><button class="filter" data-filter="Monténégro">Monténégro</button><button class="filter" data-filter="Grèce">Grèce</button>
+    </div>
+    <div class="stays" id="stays">
+      <article class="stay" data-country="Albanie"><div class="number">01</div><div><div class="stay-top"><h3>Shkodër</h3><span class="country">Albanie</span></div><div class="dates">21 → 23 juillet</div><p>Première halte au nord de l’Albanie, aux portes des Alpes albanaises et du lac de Shkodër.</p><div class="nights">2 nuits · Hébergement réservé</div></div><div class="price">80 €</div></article>
+      <article class="stay" data-country="Monténégro"><div class="number">02</div><div><div class="stay-top"><h3>Podgorica</h3><span class="country">Monténégro</span></div><div class="dates">23 → 25 juillet</div><p>Étape au cœur du pays, pratique pour explorer les environs et rejoindre la côte.</p><div class="nights">2 nuits · Hébergement réservé</div></div><div class="price">106 €</div></article>
+      <article class="stay" data-country="Monténégro"><div class="number">03</div><div><div class="stay-top"><h3>Dub · Kotor</h3><span class="country">Monténégro</span></div><div class="dates">25 → 27 juillet</div><p>Deux nuits près de la baie de Kotor, entre villages historiques et paysages de fjord.</p><div class="nights">2 nuits · Hébergement réservé</div></div><div class="price">240 €</div></article>
+      <article class="stay" data-country="Albanie"><div class="number">04</div><div><div class="stay-top"><h3>Sarandë</h3><span class="country">Albanie</span></div><div class="dates">27 → 30 juillet</div><p>Trois nuits sur la Riviera albanaise pour profiter des plages et des eaux ioniennes.</p><div class="nights">3 nuits · Hébergement réservé</div></div><div class="price">195 €</div></article>
+      <article class="stay" data-country="Grèce"><div class="number">05</div><div><div class="stay-top"><h3>Nikopoli · Prévéza</h3><span class="country">Grèce</span></div><div class="dates">30 juillet → 1 août</div><p>Parenthèse grecque dans la région de Prévéza, entre littoral ionien et site antique de Nicopolis.</p><div class="nights">2 nuits · Hébergement réservé</div></div><div class="price">230 €</div></article>
+      <article class="stay" data-country="Albanie"><div class="number">06</div><div><div class="stay-top"><h3>Gjirokastër</h3><span class="country">Albanie</span></div><div class="dates">1 → 2 août</div><p>Une nuit dans la ville de pierre classée au patrimoine mondial, au charme ottoman.</p><div class="nights">1 nuit · Hébergement réservé</div></div><div class="price">52 €</div></article>
+      <article class="stay" data-country="Albanie"><div class="number">07</div><div><div class="stay-top"><h3>Berat</h3><span class="country">Albanie</span></div><div class="dates">2 → 3 août</div><p>Découverte de la « ville aux mille fenêtres » et de ses quartiers historiques.</p><div class="nights">1 nuit · Hébergement réservé</div></div><div class="price">72 €</div></article>
+      <article class="stay" data-country="Albanie"><div class="number">08</div><div><div class="stay-top"><h3>Tirana · Bathore</h3><span class="country">Albanie</span></div><div class="dates">3 → 5 août</div><p>Dernière halte avant le retour à l’aéroport de Tirana le 5 août.</p><div class="nights">2 nuits · Hébergement réservé</div></div><div class="price">108,80 €</div></article>
+    </div>
+  </section>
+  <section class="section" id="pratique">
+    <div class="section-head"><div><div class="eyebrow">À garder en tête</div><h2 class="section-title">L’esprit du voyage</h2></div></div>
+    <div class="info-grid">
+      <article class="info"><div class="icon">🥾</div><h3>Randonnées</h3><p>Objectif : des boucles de 3 à 6 heures maximum, avec parking identifié et pause pique-nique. Les parcours seront ajoutés après vérification des accès et conditions.</p></article>
+      <article class="info"><div class="icon">🌊</div><h3>Plages & nature</h3><p>Priorité aux belles plages, aux criques et aux lieux de baignade. Prévoir des journées plus légères après les étapes de route ou de randonnée.</p></article>
+      <article class="info"><div class="icon">🥙</div><h3>Repas & budget</h3><p>Privilégier les petites adresses locales et les options halal, avec des courses simples pour maîtriser le budget familial.</p></article>
+    </div>
+  </section>
+  <section class="section">
+    <div class="budget"><div><div class="eyebrow">Hébergements réservés</div><strong>1 083,80 €</strong><p>8 logements · 15 nuits · 5 voyageurs</p></div><small>Montant communiqué pour les hébergements. Les transports, carburant, péages, repas, activités et éventuels frais ne sont pas inclus.</small></div>
+  </section>
+</main>
+<footer class="footer"><strong>Road trip familial · Été 2027</strong><br>Albanie · Monténégro · Grèce<br><span>Version de travail — les informations pratiques seront complétées et vérifiées avant le départ.</span></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const stops=[
+ {name:"Shkodër",country:"Albanie",date:"21–23 juillet",coords:[42.0683,19.5126]},
+ {name:"Podgorica",country:"Monténégro",date:"23–25 juillet",coords:[42.4304,19.2594]},
+ {name:"Dub · Kotor",country:"Monténégro",date:"25–27 juillet",coords:[42.4207,18.7682]},
+ {name:"Sarandë",country:"Albanie",date:"27–30 juillet",coords:[39.8756,20.0053]},
+ {name:"Nikopoli · Prévéza",country:"Grèce",date:"30 juillet–1 août",coords:[39.0130,20.7180]},
+ {name:"Gjirokastër",country:"Albanie",date:"1–2 août",coords:[40.0758,20.1389]},
+ {name:"Berat",country:"Albanie",date:"2–3 août",coords:[40.7058,19.9522]},
+ {name:"Tirana · Bathore",country:"Albanie",date:"3–5 août",coords:[41.3500,19.8150]}
+];
+const map=L.map('map',{scrollWheelZoom:false}).setView([41.1,19.5],6);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap'}).addTo(map);
+const points=stops.map((s,i)=>{const marker=L.marker(s.coords).addTo(map);marker.bindPopup('<strong>'+String(i+1).padStart(2,'0')+' · '+s.name+'</strong><br>'+s.country+'<br>'+s.date);return s.coords});
+L.polyline(points,{color:'#d47b4e',weight:3,opacity:.85,dashArray:'7 8'}).addTo(map);
+map.fitBounds(points,{padding:[28,28]});
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.stay').forEach(card=>{card.classList.toggle('hidden',btn.dataset.filter!=='all'&&card.dataset.country!==btn.dataset.filter)})}));
+</script>
+</body>
+</html>
